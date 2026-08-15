@@ -149,7 +149,7 @@ export default function HeroSection() {
              { /*</motion.button>*/}
 
               <motion.a
-                href="/Md Salik Amir_Resume.pdf" 
+                href="/Md_Salik_Amir_Resume.pdf" 
                 download
                 className="px-8 py-3.5 rounded-full font-bold text-neon-blue text-sm font-space tracking-wide flex items-center gap-2 glass"
                 style={{ border: "1px solid rgba(0,212,255,0.3)" }}
