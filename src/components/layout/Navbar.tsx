@@ -62,7 +62,7 @@ export default function Navbar() {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.98 }}
           >
-            MSA<span className="text-white">.</span>
+            MD SALIK AMIR<span className="text-white">.</span>
           </motion.button>
 
           {/* Desktop links */}

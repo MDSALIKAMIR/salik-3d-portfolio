@@ -63,7 +63,7 @@ export default function LoadingScreen() {
                   animate={{ scale: [1, 1.1, 1] }}
                   transition={{ duration: 2, repeat: Infinity }}
                 >
-                  MSA
+                  SALIK
                 </motion.span>
               </div>
             </div>

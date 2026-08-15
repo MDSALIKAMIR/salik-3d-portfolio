@@ -160,18 +160,30 @@ export const PROJECTS = [
     gradient: "from-purple-600 to-pink-500",
     category: "Frontend",
   },
-  // {
-  //   id: 3,
-  //   title: "Graphical Calculator",
-  //   description:
-  //     "A modern calculator project with graphical interface and advanced mathematical calculation capabilities.",
-  //   tech: ["C++", "GUI", "Algorithm Design"],
-  //   github: "https://github.com/",
-  //   live: "#",
-  //   color: "#00ffff",
-  //   gradient: "from-cyan-600 to-teal-500",
-  //   category: "Software",
-  // },
+  {
+    id: 3,
+    title: "AI Graphical Calculator",
+    description:
+      "A modern AI-powered graphical calculator with scientific calculations, graph plotting, expression solving, history, and a responsive user interface",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "React","REST API" , "AI",],
+    github: "https://github.com/MDSALIKAMIR/calculator",
+    live: "https://calculator-vert-mu-30.vercel.app/",
+    color: "#00ffff",
+    gradient: "from-cyan-600 to-teal-500",
+    category: "AI Software",
+  },
+  {
+  id: 4,
+  title: "AI Weather Dashboard",
+  description:
+    "A modern real-time weather dashboard with current weather, 16-day forecasts, hourly predictions, historical weather data, air quality monitoring, interactive charts, sunrise and sunset information, weather alerts, location search, and a responsive user interface",
+  tech: ["Next.js","TypeScript","React","Tailwind CSS","Open-Meteo API","REST API","Recharts","Framer Motion" ],
+  github: "https://github.com/MDSALIKAMIR/Weather",
+  live: "https://weather-blush-zeta.vercel.app/",
+  color: "#00bfff",
+  gradient: "from-blue-600 to-cyan-500",
+  category: "Weather Application",
+},
 ];
 
 export const EXPERIENCE = [

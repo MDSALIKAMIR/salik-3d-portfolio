@@ -17,7 +17,7 @@ export default function Footer() {
             className="text-2xl font-black font-space gradient-text"
             whileHover={{ scale: 1.05 }}
           >
-            MSA<span className="text-white">.</span>
+            MD SALIK AMIR<span className="text-white">.</span>
           </motion.div>
 
           {/* Copyright */}
