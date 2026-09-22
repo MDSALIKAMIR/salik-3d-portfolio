@@ -1,7 +1,10 @@
+import { Github } from "lucide-react";
+import { title } from "process";
+
 export const PORTFOLIO_DATA = {
   name: "Md Salik Amir",
-  role: ["Frontend Developer", "Web Developer", "DevOps Enthusiast"],
-  tagline: "Building futuristic digital experiences with modern web technologies.",
+  role: ["Web Developer", "AI Enthusiast", "DevOps Enthusiast"],
+  tagline: "Building practical web and AI-powered applications while exploring DevOps.",
   location: "Madhubani, Bihar, India",
   email: "mdsalikamir@gmail.com",
   WhatsApp: "+91 78588 02094",
@@ -11,14 +14,14 @@ export const PORTFOLIO_DATA = {
     linkedin: "https://www.linkedin.com/in/md-salik-amir-955307342//",
     instagram: "https://www.instagram.com/innocent_salik_01?igsh=NjI3NG1iZmVyMGxo/",
   },
-  about: `Passionate Frontend Developer and DevOps Enthusiast with a strong interest in building responsive web applications and learning modern DevOps practices. Skilled in HTML, CSS, JavaScript, React, Python, Linux, Git, Docker, and Jenkins. I enjoy solving real-world problems, exploring new technologies, and continuously improving my development and automation skills.`,
+  about: `I’m a BCA student and aspiring software developer with a strong interest in web development, AI-powered applications, and DevOps. I enjoy building practical projects that solve real-world problems using HTML, CSS, JavaScript, Python, SQL, and modern web technologies. Recently, I built CareerMatch AI, an AI-powered platform that analyzes resumes and compares them with specific job descriptions. I’m also exploring Git, Linux, Docker, Jenkins, and CI/CD to strengthen my understanding of software development and deployment.`,
 };
 
 export const SKILLS = [
-  { name: "HTML", level: 85, category: "frontend", icon: "🌐" },
-  { name: "CSS", level: 80, category: "frontend", icon: "🎨" },
-  { name: "JavaScript", level: 75, category: "frontend", icon: "⚡" },
-  { name: "React.js", level: 70, category: "frontend", icon: "⚛️" },
+  { name: "HTML", level: 60, category: "frontend", icon: "🌐" },
+  { name: "CSS", level: 50, category: "frontend", icon: "🎨" },
+  { name: "JavaScript", level: 50, category: "frontend", icon: "⚡" },
+  { name: "React.js", level: 40, category: "frontend", icon: "⚛️" },
   { name: "Linux", level: 80, category: "OS", icon: "🐧" },
   { name: "Git", level: 90, category: "tools", icon: "🌿" },
   { name: "GitHub", level: 90, category: "tools", icon: "🐙" },
@@ -183,6 +186,24 @@ export const PROJECTS = [
   color: "#00bfff",
   gradient: "from-blue-600 to-cyan-500",
   category: "Weather Application",
+},
+{
+  id: 5,
+  title: "CareerMatch AI",
+  description:
+    "An AI-powered career platform that analyzes resumes and compares them with specific job descriptions to help candidates understand their job fit, skills, and potential skill gaps.",
+  tech: [
+    "Next.js",
+    "React.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "Artificial Intelligence"
+  ],
+  github: "https://github.com/MDSALIKAMIR/CareerMatch-AI",
+  live: "https://careermatch-ai-xi.vercel.app/",
+  color: "#8b5cf6",
+  gradient: "from-purple-600 to-cyan-500",
+  category: "AI Software",
 },
 ];
 

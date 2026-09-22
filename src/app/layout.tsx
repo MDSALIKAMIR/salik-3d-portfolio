@@ -17,9 +17,9 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Md Salik Amir | Full Stack Developer",
+  title: "Md Salik Amir | Web Developer & AI Enthusiast",
   description:
-    "Full Stack Developer | Frontend Developer | MERN Stack Developer. Building futuristic digital experiences with modern web technologies.",
+    "Portfolio of Md Salik Amir, a BCA student building web, AI-powered applications and exploring DevOps.",
   keywords: [
     "Full Stack Developer",
     "Frontend Developer",

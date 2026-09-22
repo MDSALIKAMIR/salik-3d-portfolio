@@ -103,8 +103,8 @@ export default function HeroSection() {
             >
               <TypeAnimation
                 sequence={[
-                  "Frontend Developer", 2000,
                   "Web Developer", 2000,
+                  "AI Enthusiast", 2000,
                   "DevOps Enthusiast", 2000,
                 ]}
                 wrapper="span"
