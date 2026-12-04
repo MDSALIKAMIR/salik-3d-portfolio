@@ -90,7 +90,7 @@ export default function Navbar() {
               </button>
             ))}
             <motion.a
-              href="/Md_Salik_Amir_Resume.pdf"
+              href="/Md Salik Amir - Resume.pdf"
               download
               className="px-5 py-2 rounded-full text-sm font-semibold text-dark-900 font-space"
               style={{
